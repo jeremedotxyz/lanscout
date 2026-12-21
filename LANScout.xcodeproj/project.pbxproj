@@ -1,0 +1,660 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		201618625C13E5C6CF3C62B1 /* ARPTableParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDC5D68C9B0828C902D97F85 /* ARPTableParserTests.swift */; };
+		272A6E942B2212EFF3ADEECB /* MobileDeviceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DFF7B778D946E80D71144E4 /* MobileDeviceDetailView.swift */; };
+		2A1A84C4BCE1347D236B5B56 /* MobileSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9836CF02AE0566E5DE302017 /* MobileSettingsView.swift */; };
+		3FB000CDA2F5BF0B9E917E0E /* LANScoutCore in Frameworks */ = {isa = PBXBuildFile; productRef = ECC3A00420260231E0D082B5 /* LANScoutCore */; };
+		444B9B48E5E9C850AE74C0A4 /* MobileScanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E3DFD73494806672D5D0F29 /* MobileScanViewModel.swift */; };
+		50431711C1BA43C6E8C3F1A5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ECAFB8A03FD2764F199359D4 /* Assets.xcassets */; };
+		5587C5BD0DD464C5F1AD89E3 /* MobileContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5678EEA3751A790FED4F72E /* MobileContentView.swift */; };
+		6B11734B8FBD336BAB5DB014 /* DeviceClassifierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25B77F0877A61981B9D9D9B1 /* DeviceClassifierTests.swift */; };
+		7079A75FDCC8FE2991C6E1DE /* OUIDatabaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D56EF6C5FCECDCC8FBD896 /* OUIDatabaseTests.swift */; };
+		737B0D017CE25B8551E1CF68 /* LANScoutMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AD9E997B82A9DC5FE0C835 /* LANScoutMacApp.swift */; };
+		7FAE29E02F3983B5A1F3F769 /* LANScoutMobileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAEFE7A27F10D7BBF52699A8 /* LANScoutMobileApp.swift */; };
+		8C16B12F05126E5A96FA9597 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5F56E9EE00A9C34AF45BCB54 /* Assets.xcassets */; };
+		9D7EA804A73BE018AD7C529B /* MacSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4037607A72344F58F674B270 /* MacSettingsView.swift */; };
+		A632A42306376986F34E66F4 /* MacContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8001599A486580D5199F3E20 /* MacContentView.swift */; };
+		AC2E4B27BD7F067647EE0F95 /* SSDPParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E27D97E01CE0A35ECFA3B9F8 /* SSDPParserTests.swift */; };
+		B4EEF8F471008FB4AA343AF9 /* DeviceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B94DC11F335B7334FD90AF9D /* DeviceDetailView.swift */; };
+		BD7261E72F09AF522E93BF93 /* LANScoutCore in Frameworks */ = {isa = PBXBuildFile; productRef = ABBCF7285C7102E821B54317 /* LANScoutCore */; };
+		C06EAA3E5DF6625D37E1DB05 /* LANScoutCore in Frameworks */ = {isa = PBXBuildFile; productRef = 50BD522B2ABF276CE69865ED /* LANScoutCore */; };
+		DF18323A971445B07A3C5426 /* ControllerInventoryParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACDF0175637C01E78A8C7A9 /* ControllerInventoryParserTests.swift */; };
+		EFC14929C6DE9867A140833F /* IPv4SubnetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A76B5255C4F3415BC5B088 /* IPv4SubnetTests.swift */; };
+		F9A3EA0C039F85ECE4D91611 /* ScanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB9382643B4478705BE5493 /* ScanViewModel.swift */; };
+		FE33D5B9432AADFBC57F045F /* DeviceExporterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40A08180A743634EBC2F4CF6 /* DeviceExporterTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		15AD9E997B82A9DC5FE0C835 /* LANScoutMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANScoutMacApp.swift; sourceTree = "<group>"; };
+		25B77F0877A61981B9D9D9B1 /* DeviceClassifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceClassifierTests.swift; sourceTree = "<group>"; };
+		4037607A72344F58F674B270 /* MacSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSettingsView.swift; sourceTree = "<group>"; };
+		40A08180A743634EBC2F4CF6 /* DeviceExporterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceExporterTests.swift; sourceTree = "<group>"; };
+		4D66A2A41A770DBC6870EA10 /* LANScoutCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LANScoutCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		54D0E4898A69C0FE3980D0F5 /* LANScoutCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LANScoutCore; path = Packages/LANScoutCore; sourceTree = SOURCE_ROOT; };
+		5BB9382643B4478705BE5493 /* ScanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanViewModel.swift; sourceTree = "<group>"; };
+		5F56E9EE00A9C34AF45BCB54 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		669BB670786A0F79BBC50FF3 /* LANScoutMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LANScoutMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E3DFD73494806672D5D0F29 /* MobileScanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileScanViewModel.swift; sourceTree = "<group>"; };
+		70D56EF6C5FCECDCC8FBD896 /* OUIDatabaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OUIDatabaseTests.swift; sourceTree = "<group>"; };
+		76A76B5255C4F3415BC5B088 /* IPv4SubnetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPv4SubnetTests.swift; sourceTree = "<group>"; };
+		8001599A486580D5199F3E20 /* MacContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacContentView.swift; sourceTree = "<group>"; };
+		8DFF7B778D946E80D71144E4 /* MobileDeviceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileDeviceDetailView.swift; sourceTree = "<group>"; };
+		9836CF02AE0566E5DE302017 /* MobileSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileSettingsView.swift; sourceTree = "<group>"; };
+		A5678EEA3751A790FED4F72E /* MobileContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileContentView.swift; sourceTree = "<group>"; };
+		B94DC11F335B7334FD90AF9D /* DeviceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceDetailView.swift; sourceTree = "<group>"; };
+		BACDF0175637C01E78A8C7A9 /* ControllerInventoryParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControllerInventoryParserTests.swift; sourceTree = "<group>"; };
+		BDC5D68C9B0828C902D97F85 /* ARPTableParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARPTableParserTests.swift; sourceTree = "<group>"; };
+		DAEFE7A27F10D7BBF52699A8 /* LANScoutMobileApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANScoutMobileApp.swift; sourceTree = "<group>"; };
+		E27D97E01CE0A35ECFA3B9F8 /* SSDPParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSDPParserTests.swift; sourceTree = "<group>"; };
+		ECAFB8A03FD2764F199359D4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F51FE6AABB641A2858FB118C /* LANScoutMobile.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LANScoutMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8C6641D21266431A40BE9056 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD7261E72F09AF522E93BF93 /* LANScoutCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99FABD1AE99199389AF334C3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C06EAA3E5DF6625D37E1DB05 /* LANScoutCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD02056EACA8432C06BAA4FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FB000CDA2F5BF0B9E917E0E /* LANScoutCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A712BC034D6F7626E54E68D /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				54D0E4898A69C0FE3980D0F5 /* LANScoutCore */,
+				FEDA33960F6C6EA6245E8DEE /* LANScoutCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		1E57864AFA649F0F4B2E7005 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				B0E89D1315E9516F3EB0BFBC /* LANScoutCoreTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		3F37C72D2C31A3E94223499F /* LANScoutMobile */ = {
+			isa = PBXGroup;
+			children = (
+				ECAFB8A03FD2764F199359D4 /* Assets.xcassets */,
+				DAEFE7A27F10D7BBF52699A8 /* LANScoutMobileApp.swift */,
+				A6090B0837859D2589C65BDC /* ViewModels */,
+				871B4E669D10A735EB5AD407 /* Views */,
+			);
+			path = LANScoutMobile;
+			sourceTree = "<group>";
+		};
+		4540DA1B59327962C0C1A549 = {
+			isa = PBXGroup;
+			children = (
+				D5F894DFEF4D58D77A94E28C /* LANScoutMac */,
+				3F37C72D2C31A3E94223499F /* LANScoutMobile */,
+				1A712BC034D6F7626E54E68D /* Packages */,
+				DF6F5BE950ADDBB395B5FD44 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		71CC03A917F511ED7DBD0CBB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B94DC11F335B7334FD90AF9D /* DeviceDetailView.swift */,
+				8001599A486580D5199F3E20 /* MacContentView.swift */,
+				4037607A72344F58F674B270 /* MacSettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		871B4E669D10A735EB5AD407 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A5678EEA3751A790FED4F72E /* MobileContentView.swift */,
+				8DFF7B778D946E80D71144E4 /* MobileDeviceDetailView.swift */,
+				9836CF02AE0566E5DE302017 /* MobileSettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A6090B0837859D2589C65BDC /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6E3DFD73494806672D5D0F29 /* MobileScanViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		B0E89D1315E9516F3EB0BFBC /* LANScoutCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				BDC5D68C9B0828C902D97F85 /* ARPTableParserTests.swift */,
+				BACDF0175637C01E78A8C7A9 /* ControllerInventoryParserTests.swift */,
+				25B77F0877A61981B9D9D9B1 /* DeviceClassifierTests.swift */,
+				40A08180A743634EBC2F4CF6 /* DeviceExporterTests.swift */,
+				76A76B5255C4F3415BC5B088 /* IPv4SubnetTests.swift */,
+				70D56EF6C5FCECDCC8FBD896 /* OUIDatabaseTests.swift */,
+				E27D97E01CE0A35ECFA3B9F8 /* SSDPParserTests.swift */,
+			);
+			path = LANScoutCoreTests;
+			sourceTree = "<group>";
+		};
+		CB92649760B919B5B66EDC8F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				5BB9382643B4478705BE5493 /* ScanViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D5F894DFEF4D58D77A94E28C /* LANScoutMac */ = {
+			isa = PBXGroup;
+			children = (
+				5F56E9EE00A9C34AF45BCB54 /* Assets.xcassets */,
+				15AD9E997B82A9DC5FE0C835 /* LANScoutMacApp.swift */,
+				CB92649760B919B5B66EDC8F /* ViewModels */,
+				71CC03A917F511ED7DBD0CBB /* Views */,
+			);
+			path = LANScoutMac;
+			sourceTree = "<group>";
+		};
+		DF6F5BE950ADDBB395B5FD44 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4D66A2A41A770DBC6870EA10 /* LANScoutCoreTests.xctest */,
+				669BB670786A0F79BBC50FF3 /* LANScoutMac.app */,
+				F51FE6AABB641A2858FB118C /* LANScoutMobile.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FEDA33960F6C6EA6245E8DEE /* LANScoutCore */ = {
+			isa = PBXGroup;
+			children = (
+				1E57864AFA649F0F4B2E7005 /* Tests */,
+			);
+			path = LANScoutCore;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		430BD8E5F55046DF02C70259 /* LANScoutMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D07F7DC48789B86382895E0 /* Build configuration list for PBXNativeTarget "LANScoutMac" */;
+			buildPhases = (
+				8C533B926A798FC2214A5FDA /* Sources */,
+				65D455370F104D05DA27BFE3 /* Resources */,
+				DD02056EACA8432C06BAA4FD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LANScoutMac;
+			packageProductDependencies = (
+				ECC3A00420260231E0D082B5 /* LANScoutCore */,
+			);
+			productName = LANScoutMac;
+			productReference = 669BB670786A0F79BBC50FF3 /* LANScoutMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		480BA3D3E9E887D154407A5B /* LANScoutMobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE21D4065DBF85C9558A5919 /* Build configuration list for PBXNativeTarget "LANScoutMobile" */;
+			buildPhases = (
+				B4B1032B27FA5EA7C10EAA6E /* Sources */,
+				4CBDB8AF59E379CA87C17309 /* Resources */,
+				99FABD1AE99199389AF334C3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LANScoutMobile;
+			packageProductDependencies = (
+				50BD522B2ABF276CE69865ED /* LANScoutCore */,
+			);
+			productName = LANScoutMobile;
+			productReference = F51FE6AABB641A2858FB118C /* LANScoutMobile.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6B80945BA9136431D76796E0 /* LANScoutCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 27D591901313BF9D28F5A6A4 /* Build configuration list for PBXNativeTarget "LANScoutCoreTests" */;
+			buildPhases = (
+				E665133FF218F6E0D3C17DA3 /* Sources */,
+				8C6641D21266431A40BE9056 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LANScoutCoreTests;
+			packageProductDependencies = (
+				ABBCF7285C7102E821B54317 /* LANScoutCore */,
+			);
+			productName = LANScoutCoreTests;
+			productReference = 4D66A2A41A770DBC6870EA10 /* LANScoutCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B9717D1E5649B7F9E5187FAA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = B63D09357DCA1946FE835F75 /* Build configuration list for PBXProject "LANScout" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4540DA1B59327962C0C1A549;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C1AEC7ABCAF45E2A67622A5E /* XCLocalSwiftPackageReference "Packages/LANScoutCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DF6F5BE950ADDBB395B5FD44 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				430BD8E5F55046DF02C70259 /* LANScoutMac */,
+				480BA3D3E9E887D154407A5B /* LANScoutMobile */,
+				6B80945BA9136431D76796E0 /* LANScoutCoreTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4CBDB8AF59E379CA87C17309 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				50431711C1BA43C6E8C3F1A5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		65D455370F104D05DA27BFE3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C16B12F05126E5A96FA9597 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8C533B926A798FC2214A5FDA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4EEF8F471008FB4AA343AF9 /* DeviceDetailView.swift in Sources */,
+				737B0D017CE25B8551E1CF68 /* LANScoutMacApp.swift in Sources */,
+				A632A42306376986F34E66F4 /* MacContentView.swift in Sources */,
+				9D7EA804A73BE018AD7C529B /* MacSettingsView.swift in Sources */,
+				F9A3EA0C039F85ECE4D91611 /* ScanViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4B1032B27FA5EA7C10EAA6E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7FAE29E02F3983B5A1F3F769 /* LANScoutMobileApp.swift in Sources */,
+				5587C5BD0DD464C5F1AD89E3 /* MobileContentView.swift in Sources */,
+				272A6E942B2212EFF3ADEECB /* MobileDeviceDetailView.swift in Sources */,
+				444B9B48E5E9C850AE74C0A4 /* MobileScanViewModel.swift in Sources */,
+				2A1A84C4BCE1347D236B5B56 /* MobileSettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E665133FF218F6E0D3C17DA3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				201618625C13E5C6CF3C62B1 /* ARPTableParserTests.swift in Sources */,
+				DF18323A971445B07A3C5426 /* ControllerInventoryParserTests.swift in Sources */,
+				6B11734B8FBD336BAB5DB014 /* DeviceClassifierTests.swift in Sources */,
+				FE33D5B9432AADFBC57F045F /* DeviceExporterTests.swift in Sources */,
+				EFC14929C6DE9867A140833F /* IPv4SubnetTests.swift in Sources */,
+				7079A75FDCC8FE2991C6E1DE /* OUIDatabaseTests.swift in Sources */,
+				AC2E4B27BD7F067647EE0F95 /* SSDPParserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2F85E948D6AF5CE71E1C4377 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LANScoutMobile/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lanscout.mobile;
+				PRODUCT_NAME = LANScout;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A712A7A005A3B3152A209F3F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_ENTITLEMENTS = LANScoutMac/LANScoutMac.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LANScoutMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lanscout.mac;
+				PRODUCT_NAME = LANScout;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A9131CACD6D30048AE22B04D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AAA3A9A6EB999ABDC2B58D04 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lanscout.core.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		BA358A8F020B9141EF0F0EC4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lanscout.core.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C59C392AE3178CF938B2201E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LANScoutMobile/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lanscout.mobile;
+				PRODUCT_NAME = LANScout;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DE125B568D69197AA9F7CC7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		EAD3C0035B238AF3AC793518 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_ENTITLEMENTS = LANScoutMac/LANScoutMac.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LANScoutMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lanscout.mac;
+				PRODUCT_NAME = LANScout;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D07F7DC48789B86382895E0 /* Build configuration list for PBXNativeTarget "LANScoutMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A712A7A005A3B3152A209F3F /* Debug */,
+				EAD3C0035B238AF3AC793518 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		27D591901313BF9D28F5A6A4 /* Build configuration list for PBXNativeTarget "LANScoutCoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA358A8F020B9141EF0F0EC4 /* Debug */,
+				AAA3A9A6EB999ABDC2B58D04 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B63D09357DCA1946FE835F75 /* Build configuration list for PBXProject "LANScout" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9131CACD6D30048AE22B04D /* Debug */,
+				DE125B568D69197AA9F7CC7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE21D4065DBF85C9558A5919 /* Build configuration list for PBXNativeTarget "LANScoutMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C59C392AE3178CF938B2201E /* Debug */,
+				2F85E948D6AF5CE71E1C4377 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C1AEC7ABCAF45E2A67622A5E /* XCLocalSwiftPackageReference "Packages/LANScoutCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LANScoutCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		50BD522B2ABF276CE69865ED /* LANScoutCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LANScoutCore;
+		};
+		ABBCF7285C7102E821B54317 /* LANScoutCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LANScoutCore;
+		};
+		ECC3A00420260231E0D082B5 /* LANScoutCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LANScoutCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B9717D1E5649B7F9E5187FAA /* Project object */;
+}

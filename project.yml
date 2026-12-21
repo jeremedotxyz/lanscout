@@ -1,0 +1,99 @@
+name: LANScout
+options:
+  bundleIdPrefix: com.lanscout
+  deploymentTarget:
+    macOS: "14.0"
+    iOS: "17.0"
+  createIntermediateGroups: true
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: true
+packages:
+  LANScoutCore:
+    path: Packages/LANScoutCore
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 1.0
+targets:
+  LANScoutMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: LANScoutMac
+        excludes:
+          - Info.plist
+          - LANScoutMac.entitlements
+    dependencies:
+      - package: LANScoutCore
+        product: LANScoutCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lanscout.mac
+        PRODUCT_NAME: LANScout
+        INFOPLIST_FILE: LANScoutMac/Info.plist
+        CODE_SIGN_ENTITLEMENTS: LANScoutMac/LANScoutMac.entitlements
+        ENABLE_APP_SANDBOX: NO
+        COMBINE_HIDPI_IMAGES: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGNING_ALLOWED: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+    scheme:
+      testTargets:
+        - LANScoutCoreTests
+  LANScoutMobile:
+    type: application
+    platform: iOS
+    sources:
+      - path: LANScoutMobile
+        excludes:
+          - Info.plist
+          - LANScoutMobile.entitlements
+    dependencies:
+      - package: LANScoutCore
+        product: LANScoutCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lanscout.mobile
+        PRODUCT_NAME: LANScout
+        INFOPLIST_FILE: LANScoutMobile/Info.plist
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGNING_ALLOWED: YES
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+  LANScoutCoreTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Packages/LANScoutCore/Tests/LANScoutCoreTests
+    dependencies:
+      - package: LANScoutCore
+        product: LANScoutCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lanscout.core.tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_IDENTITY: "-"
+schemes:
+  LANScoutMac:
+    build:
+      targets:
+        LANScoutMac: all
+        LANScoutCoreTests: [test]
+    test:
+      targets:
+        - LANScoutCoreTests
+    run:
+      config: Debug
+  LANScoutMobile:
+    build:
+      targets:
+        LANScoutMobile: all
+    run:
+      config: Debug
